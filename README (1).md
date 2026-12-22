@@ -94,7 +94,7 @@ Each month of cover:     Dr Deferred revenue    Cr Revenue – HMO contracts
 
 ## Illustrative results (financial year 2026)
 
-| Deferred revenue roll-forward | ₦ |
+| Deferred revenue roll-forward | GBP |
 |---|---|
 | Opening balance, 1 January 2026 | 82,716,667 |
 | Add: annual payments received from HMOs | 323,300,000 |
@@ -136,7 +136,7 @@ What the results show:
 - Applying IFRS 15 (the five-step model, performance obligations satisfied over time, contract liabilities)
 - Financial modelling in Excel: linked sheets, dynamic formulas (`EDATE`, `DATEDIF`, `MOD`, `INDEX`/`MATCH`), roll-forward schedules
 - Model controls: an independent check on every closing balance, and the accounting policy written in plain language
-- Translating a sector business model (Nigerian healthcare, labs and HMOs) into accounting treatment
+- Translating a sector business model  into accounting treatment
 - Data visualisation for financial reporting
 
 ---
