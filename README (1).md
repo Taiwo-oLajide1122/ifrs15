@@ -16,7 +16,7 @@ All five sheets are linked. Change one contract input and every schedule, total 
 
 ## The business problem
 
-In Nigeria, many diagnostic laboratories serve patients through HMOs. A common arrangement works like this:
+In UK/Countries of the world, many diagnostic laboratories serve patients through HMOs. A common arrangement works like this:
 
 - The HMO pays the lab **once a year, in advance**.
 - In return, the lab tests the HMO's enrollees for the **next 12 months**.
