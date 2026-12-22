@@ -102,8 +102,8 @@ Each month of cover:     Dr Deferred revenue    Cr Revenue – HMO contracts
 | **Closing balance, 31 December 2026** | **134,183,333** |
 
 What the results show:
-- **Cash received is not revenue earned.** In 2026 the lab collected ₦51.5m more than it earned. That difference is the increase in its obligation to provide future service.
-- **The balance swings with payment dates.** It peaks at ₦192.6m in July 2026, when Greenleaf Health renews and Lifespring starts, then falls as the service is delivered.
+- **Cash received is not revenue earned.** In 2026 the lab collected GBP51.5m more than it earned. That difference is the increase in its obligation to provide future service.
+- **The balance swings with payment dates.** It peaks at GBP192.6m in July 2026, when Greenleaf Health renews and Lifespring starts, then falls as the service is delivered.
 - **All of the year-end balance is current.** Each HMO pays only one year at a time, so the full closing balance will be recognised as revenue within 12 months.
 
 ![Deferred revenue movement](images/deferred_revenue_chart.png)
