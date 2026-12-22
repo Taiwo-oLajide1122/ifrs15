@@ -170,5 +170,5 @@ This project illustrates accounting principles for learning and portfolio purpos
 
 ## Author
 
-**[Your name]**, [your title, e.g. Finance Analyst | Financial Modelling | IFRS]
-[LinkedIn profile link] · [email, optional]
+**Taiwo Olajide**, ACA, e.g. Finance Analyst | Financial Modelling | IFRS]
+[remijidetai730@gmail.com]
